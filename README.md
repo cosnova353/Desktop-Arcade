@@ -1,5 +1,3 @@
-# Desktop-Arcade
-
 DESKTOP CHAOS — PYTHON EDITION
 ==============================
 
